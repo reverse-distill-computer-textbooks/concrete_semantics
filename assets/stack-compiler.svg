@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 208" role="img" aria-labelledby="title desc">
+<title id="title">Stack trace for nested subtraction</title>
+<desc id="desc">Top first. After pushing 10, 8 and 3 onto a stack initially containing 77, the first subtraction leaves 5, 10, 77 and the second leaves 5, 77.</desc>
+<rect width="540" height="208" fill="#f1f6fc" rx="13"/>
+<g fill="#183651" font-family="system-ui,sans-serif" font-size="19" text-anchor="middle">
+<text x="270" y="32">10 − (8 − 3) · stack top at left</text>
+<rect x="35" y="67" width="137" height="62" rx="6" fill="#d8eaff"/>
+<rect x="202" y="67" width="137" height="62" rx="6" fill="#fbe3ad"/>
+<rect x="369" y="67" width="137" height="62" rx="6" fill="#cdebdc"/>
+<text x="103" y="105">3, 8, 10, 77</text><text x="270" y="105">5, 10, 77</text><text x="438" y="105">5, 77</text>
+<path d="M176 97h22m-7-6 7 6-7 6m152-6h22m-7-6 7 6-7 6" fill="none" stroke="#305575" stroke-width="2"/>
+<text x="270" y="165">pop right, pop left, push left − right</text>
+</g>
+</svg>

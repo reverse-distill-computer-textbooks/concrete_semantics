@@ -1,0 +1,87 @@
+[
+  {
+    "file": "start.md",
+    "title": "Start here",
+    "part": "Orientation"
+  },
+  {
+    "file": "chapters/01.md",
+    "title": "01 · Introduction",
+    "part": "Part I · Isabelle"
+  },
+  {
+    "file": "chapters/02.md",
+    "title": "02 · Programming and Proving",
+    "part": "Part I · Isabelle"
+  },
+  {
+    "file": "chapters/03.md",
+    "title": "03 · Case Study: IMP Expressions",
+    "part": "Part I · Isabelle"
+  },
+  {
+    "file": "chapters/04.md",
+    "title": "04 · Logic and Proof Beyond Equality",
+    "part": "Part I · Isabelle"
+  },
+  {
+    "file": "chapters/05.md",
+    "title": "05 · Isar: A Language for Structured Proofs",
+    "part": "Part I · Isabelle"
+  },
+  {
+    "file": "chapters/06.md",
+    "title": "06 · Introduction",
+    "part": "Part II · Semantics"
+  },
+  {
+    "file": "chapters/07.md",
+    "title": "07 · IMP: A Simple Imperative Language",
+    "part": "Part II · Semantics"
+  },
+  {
+    "file": "chapters/08.md",
+    "title": "08 · Compiler",
+    "part": "Part II · Semantics"
+  },
+  {
+    "file": "chapters/09.md",
+    "title": "09 · Types",
+    "part": "Part II · Semantics"
+  },
+  {
+    "file": "chapters/10.md",
+    "title": "10 · Program Analysis",
+    "part": "Part II · Semantics"
+  },
+  {
+    "file": "chapters/11.md",
+    "title": "11 · Denotational Semantics",
+    "part": "Part II · Semantics"
+  },
+  {
+    "file": "chapters/12.md",
+    "title": "12 · Hoare Logic",
+    "part": "Part II · Semantics"
+  },
+  {
+    "file": "chapters/13.md",
+    "title": "13 · Abstract Interpretation",
+    "part": "Part II · Semantics"
+  },
+  {
+    "file": "chapters/appendix-a.md",
+    "title": "Appendix A · Auxiliary Definitions",
+    "part": "Appendices"
+  },
+  {
+    "file": "chapters/appendix-b.md",
+    "title": "Appendix B · Symbols",
+    "part": "Appendices"
+  },
+  {
+    "file": "chapters/appendix-c.md",
+    "title": "Appendix C · Theories",
+    "part": "Appendices"
+  }
+]

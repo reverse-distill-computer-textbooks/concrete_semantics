@@ -1,0 +1,3 @@
+session Stack_Compiler_Lab = HOL +
+  options [document = false]
+  theories Stack_Compiler
